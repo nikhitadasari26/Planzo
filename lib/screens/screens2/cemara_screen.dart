@@ -40,13 +40,15 @@ class _MyCemaraState extends State<MyCemara> {
         ),
       ),
       body: Center(
-        child: Column(
+        child: Column(crossAxisAlignment: CrossAxisAlignment.center,
+        mainAxisAlignment: MainAxisAlignment.center,
+        spacing: 12,
           children: [
-            Text('No phots uploaded',style: TextStyle(color: Colors.white),),
+            Text('No phots uploaded',style: TextStyle(color: Colors.white,fontSize: 20),),
             TextButton(style: ButtonStyle(
               backgroundColor:WidgetStatePropertyAll(Color(0xFF573179)),
             ),onPressed: (){
-            }, child: Text('Cemara',style: TextStyle(color: Colors.white),))
+            }, child: Text('Upload',style: TextStyle(color: Colors.white,fontSize: 16),))
           ],
         ),
       ),

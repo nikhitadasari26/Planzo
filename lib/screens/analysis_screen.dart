@@ -3,6 +3,7 @@ import 'package:hive/hive.dart';
 // import 'package:planzo/camera.dart';
 import 'package:planzo_app/models/task_model.dart';
 import 'package:planzo_app/screens/main_screen.dart';
+import 'package:planzo_app/screens/screens2/cemara_screen.dart';
 import 'package:planzo_app/screens/screens2/taskdetails_screen.dart';
 import 'package:intl/intl.dart';
 
@@ -135,7 +136,7 @@ class _AnalysisScreenState extends State<AnalysisScreen> {
                                                   context,
                                                   MaterialPageRoute(
                                                       builder: (context) =>
-                                                        MyMainScreen()));
+                                                        MyCemara()));
                                             },
                                             style: ElevatedButton.styleFrom(
                                               padding: EdgeInsets.symmetric(
@@ -168,7 +169,7 @@ class _AnalysisScreenState extends State<AnalysisScreen> {
                                           ),
                                         ],
                                       ),
-                                      const SizedBox(height: 8),
+                                      const SizedBox(height: 4),
                                       Row(
                                         children: [
                                           const Icon(
@@ -187,6 +188,14 @@ class _AnalysisScreenState extends State<AnalysisScreen> {
                                           ),
                                         ],
                                       ),
+                                      Row(mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                        children: [
+                                          Text('Completed time: ${completedTasks[index].completetime}',style: TextStyle(color: Colors.white),),
+                                          IconButton(onPressed: (){
+                                            completedTasks[index].delete();
+                                          }, icon:Icon(Icons.delete,color: Colors.white,)),
+                                        ],
+                                      )
                                     ],
                                   ),
                                 ),

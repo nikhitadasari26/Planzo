@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:device_preview/device_preview.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:planzo_app/models/taskinput.dart';
-import 'package:planzo_app/screens/main_screen.dart';
+//import 'package:planzo_app/screens/main_screen.dart';
 import 'package:planzo_app/screens/screens2/splash_screen.dart';
 import 'models/task_model.dart';
 
@@ -18,13 +18,13 @@ void main() async {
   if (taskBox.isEmpty) {
     await addSampleTasks();
   }
-  runApp(MyApp());
-  // runApp(
-  //   DevicePreview(
-  //     //enabled: !kReleaseMode,
-  //     builder: (context) => const MyApp(),
-  //   ),
-  // );
+  //runApp(MyApp());
+  runApp(
+    DevicePreview(
+      //enabled: !kReleaseMode,
+      builder: (context) => const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
